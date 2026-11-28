@@ -1,7 +1,7 @@
 # 8085 Assignment
-- Name: Full Student Name
-- Student ID: 202500XXXX
-- Section/Group: Lab Group A
+- Name: Mariam Adel Aziz
+- Student ID: 2025002925
+- Section:5
 
 ## Files
 - q1_add_carry.asm
